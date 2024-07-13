@@ -50,7 +50,7 @@ FreeAdrs32_knob
 
 ## 1.1. 同梱品
 
-[基本部品](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/BaseParts.jpg)
+![基本部品](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/BaseParts.jpg)
 
 - トップ基板　（キースイッチを固定する基板、白色）
 - ミドル基板　（キーボード回路が組み込まれた基板、白色）
@@ -62,7 +62,7 @@ FreeAdrs32_knob
 
 ※ 初回限定で部品が同梱されていた場合は、下記の同梱品もご確認ください。
 
-[初回限定パーツ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
+![初回限定パーツ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
 画像に写っている部品の数は参考ですのでご注意ください。必ずしもこの通りとならないことがあります。
 
 | 名前                                                       | 数     | 備考           |
@@ -82,8 +82,8 @@ FreeAdrs32_knob
 組み立て前に下記の部品をご準備ください。
 [部品調達一覧表](https://docs.google.com/spreadsheets/d/1pztUJsqMcVY2KBSilrhS74sJxROxMmCIeXeYWQTpT3s/edit?usp=sharing)をご活用ください。
 
-[必須部品-1](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-2.jpg)
-[必須部品-2](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
+![必須部品-1](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-2.jpg)
+![必須部品-2](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
 
 | 名前                                                       | 数     | 調達先                   | 備考                                                  |
 | :--------------------------------------------------------- | :----- | :----------------------- | :---------------------------------------------------- |
@@ -113,7 +113,7 @@ FreeAdrs32_knob
 部品調達先の敬称は略させていただきます。
 以下の部品が必要になります。
 
-[ロープロファイルの MX 互換キーキャップ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/key-kaps.jpg)
+![ロープロファイルの MX 互換キーキャップ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/key-kaps.jpg)
 
 | 名前                  | 数     | 調達先                                   | 備考                      |
 | :-------------------- | :----- | :--------------------------------------- | :------------------------ |
@@ -124,7 +124,7 @@ FreeAdrs32_knob
 部品調達先の敬称は略させていただきます。
 以下の部品が必要になります。
 
-[オプション](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/option-parts.jpg)
+![オプション](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/option-parts.jpg)
 
 | 名前                 | 数     | 調達先                   | 備考                                       |
 | :------------------- | :----- | :----------------------- | :----------------------------------------- |
