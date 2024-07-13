@@ -89,8 +89,8 @@ FreeAdrs32_knob
 | :--------------------------------------------------------- | :----- | :----------------------- | :---------------------------------------------------- |
 | Pro Micro                                                  | 1 つ   | 遊舎工房                 | USB Type-C 版                                         |
 | コンスルー 12pin (2.5mm)                                   | 2 つ   | 遊舎工房                 | 背が低いと USB コネクタが基板にあたる可能性があります |
-| Gateron Upgrade Low Profile Switch Hot-Swap PCB 2.0 Socket | 32 個+ | 遊舎工房                 | Gateron.com                                           |
-| Gateron KS-33 Low Profile キースイッチ                     | 32 個+ | 遊舎工房                 | Gateron.com                                           |
+| Gateron Upgrade Low Profile Switch Hot-Swap PCB 2.0 Socket | 32 個+ | 遊舎工房                 | 指定部品                                              |
+| Gateron KS-33 Low Profile キースイッチ                     | 32 個+ | 遊舎工房                 | 指定部品                                              |
 | ダイオード(1N4148W SMD)                                    | 40 個+ | 遊舎工房, 秋月電子       | 表面実装タイプ                                        |
 | ロータリーエンコーダ (24 クリック、プッシュスイッチ付き)   | 3 個   | 遊舎工房                 | Alps EC12 シリーズ互換、高さ 17.５ mm                 |
 | コンデンサ 0.01uF                                          | 6 個+  | 秋月電子                 | 表面実装タイプ 2012 サイズ                            |
@@ -149,6 +149,8 @@ FreeAdrs32_knob
 [遊舎工房](https://shop.yushakobo.jp/products/a9900to?variant=49893653086439)さんの入門セットでも良いです。
 ただし、はんだについてはチップコンデンサー、チップ抵抗を取り付けするときに線形が 0.8mm ですとハンダの量が多くなるかもしれませんので、できれば 0.6mm のものをご用意して取り付けいただけると幸いです。
 
+![工具一式](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/tools.jpg)
+
 | 名称                       | 入門セットに含まれているもの | 備考 |
 | :------------------------- | :--------------------------- | :--- |
 | はんだごて（温度調節付き） | ◯                            |      |
@@ -177,7 +179,7 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 - チップ抵抗
 - チップコンデンサー
 - ダイオード
-- Hot-Swap キーソケット
+- Hot-Swap キーソケット (Gateron ロープロファイル用)
 - Pro Micro（コンスルー使用）
 - ロータリーエンコーダ
 
