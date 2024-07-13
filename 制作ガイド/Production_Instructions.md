@@ -50,11 +50,20 @@ FreeAdrs32_knob
 
 ## 1.1. 同梱品
 
+[基本部品](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/BaseParts.jpg)
+
 - トップ基板　（キースイッチを固定する基板、白色）
 - ミドル基板　（キーボード回路が組み込まれた基板、白色）
 - ボトムカバー (アクリルで製作しております)
 
+現在の部品バージョンは rev1.6 です。
+このバージョンは、左上のシルクプリントに誤りがあるためご注意ください。
+制作ガイドに沿って組み立てを行っていただければ動作すると思います。
+
 ※ 初回限定で部品が同梱されていた場合は、下記の同梱品もご確認ください。
+
+[初回限定パーツ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
+画像に写っている部品の数は参考ですのでご注意ください。必ずしもこの通りとならないことがあります。
 
 | 名前                                                       | 数     | 備考           |
 | :--------------------------------------------------------- | :----- | :------------- |
@@ -72,6 +81,9 @@ FreeAdrs32_knob
 
 組み立て前に下記の部品をご準備ください。
 [部品調達一覧表](https://docs.google.com/spreadsheets/d/1pztUJsqMcVY2KBSilrhS74sJxROxMmCIeXeYWQTpT3s/edit?usp=sharing)をご活用ください。
+
+[必須部品-1](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-2.jpg)
+[必須部品-2](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
 
 | 名前                                                       | 数     | 調達先                   | 備考                                                  |
 | :--------------------------------------------------------- | :----- | :----------------------- | :---------------------------------------------------- |
@@ -101,6 +113,8 @@ FreeAdrs32_knob
 部品調達先の敬称は略させていただきます。
 以下の部品が必要になります。
 
+[ロープロファイルの MX 互換キーキャップ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/key-kaps.jpg)
+
 | 名前                  | 数     | 調達先                                   | 備考                      |
 | :-------------------- | :----- | :--------------------------------------- | :------------------------ |
 | Mx 互換のキーキャップ | 32 個+ | 遊舎工房, shop.beekeeb.com, talpkeyboard | 1U サイズをお選びください |
@@ -110,18 +124,22 @@ FreeAdrs32_knob
 部品調達先の敬称は略させていただきます。
 以下の部品が必要になります。
 
+[オプション](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/option-parts.jpg)
+
 | 名前                 | 数     | 調達先                   | 備考                                       |
 | :------------------- | :----- | :----------------------- | :----------------------------------------- |
 | LED (SK6812MINI-E)   | 32 個+ | 遊舎工房                 | 表面実装タイプ YS-SK6812MINI-E でも可　    |
-| OLED                 | 1 個   | 遊舎工房                 |                                            |
+| OLED                 | 1 個   | 遊舎工房                 | ピンヘッダー、ピンソケット付き             |
 | OLED カバー          | 1 つ   | アクリルオンライン       | FreeAdrs32_knob で図面を公開しています     |
 | ４連ピンヘッダー     | 1 個   | ヒロスギネット           | PSS-410153-04, OLED 取り付けに使用します   |
-| 4 連ピンソケット     | 1 個   | ヒロスギネット           | FSS-41057-04, OLED 取り付けに使用します    |
+| ４連ピンソケット     | 1 個   | ヒロスギネット           | FSS-41057-04, OLED 取り付けに使用します    |
 | ネジ M2 3.5mm        | 4 個　 | ウィルコ                 |                                            |
 | スペーサー M2 11.0mm | 2 個   | ヒロスギネット、ウィルコ | Pro Micro 及び OLED をカバーするときに使用 |
 
 ※ ご注意
-LED で SK6812MINI がありますが、こちらは本製品では使用できませんので LED をご購入の際はお気をつけください。
+
+- ４連ピンヘッダー（ヒロスギネット）は、OLED 購入時のピンヘッダーをお使いください。
+- LED で SK6812MINI がありますが、こちらは本製品では使用できませんので LED をご購入の際はお気をつけください。
 
 # 2. 準備
 
