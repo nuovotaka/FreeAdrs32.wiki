@@ -90,7 +90,7 @@ FreeAdrs32_knob
 | Pro Micro                                                  | 1 つ   | 遊舎工房                 | USB Type-C 版                                         |
 | コンスルー 12pin (2.5mm)                                   | 2 つ   | 遊舎工房                 | 背が低いと USB コネクタが基板にあたる可能性があります |
 | Gateron Upgrade Low Profile Switch Hot-Swap PCB 2.0 Socket | 32 個+ | 遊舎工房                 | 指定部品                                              |
-| Gateron KS-33 Low Profile キースイッチ                     | 32 個+ | 遊舎工房                 | 指定部品                                              |
+| Gateron KS-33 Low Profile キースイッチ                     | 32 個+ | 遊舎工房                 | 指定部品 (軸はお好きなものが選べます)                 |
 | ダイオード(1N4148W SMD)                                    | 40 個+ | 遊舎工房, 秋月電子       | 表面実装タイプ                                        |
 | ロータリーエンコーダ (24 クリック、プッシュスイッチ付き)   | 3 個   | 遊舎工房                 | Alps EC12 シリーズ互換、高さ 17.５ mm                 |
 | コンデンサ 0.01uF                                          | 6 個+  | 秋月電子                 | 表面実装タイプ 2012 サイズ                            |
