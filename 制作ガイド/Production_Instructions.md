@@ -71,8 +71,8 @@ FreeAdrs32_knob
 組み立て前に下記の部品をご準備ください。
 [部品調達一覧表](https://docs.google.com/spreadsheets/d/1pztUJsqMcVY2KBSilrhS74sJxROxMmCIeXeYWQTpT3s/edit?usp=sharing)をご活用ください。
 
-![必須部品-1](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-2.jpg)
-![必須部品-2](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
+![必須部品-1](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-1.jpg)
+![必須部品-2](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/parts-2.jpg)
 
 | 名前                                                       | 数     | 調達先                   | 備考                                       |
 | :--------------------------------------------------------- | :----- | :----------------------- | :----------------------------------------- |
