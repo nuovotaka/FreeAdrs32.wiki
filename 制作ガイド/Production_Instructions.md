@@ -43,6 +43,10 @@ FreeAdrs32_knob
 
 </details>
 
+![完成写真](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Freeadrs32_knob.jpg)
+
+※　写真はフルオプションのものです。
+
 # 1. 部品確認
 
 商品が届きましたら同梱品の確認をお願いします。
