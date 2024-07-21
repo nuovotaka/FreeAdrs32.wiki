@@ -188,6 +188,10 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 
 向きがありませんのでパッドから外れないように取り付けしてください。
 
+![チップコンデンサーの予備はんだ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Chip-C-0.jpg)
+
+![チップコンデンサーを片側はんだ付け](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Chip-C-1.jpg)
+
 - 先ずは、パッドにはんだ（φ0.6mm）を準備しはんだゴテをあてます
 - 片側の予備ハンダができました
 - 取り付ける部分、６箇所に行います
@@ -211,6 +215,10 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 ダイオードは取り付けに向きがあります。
 ダイオードの背に微細な線が入っている方がシルクプリントの「●」の方向になります。
 
+![ダイオードの線](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/diode.jpg)
+
+![ソケットとダイオード](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket-diode.jpg)
+
 - はんだ（φ0.8mm）を準備し作業を行います。
 - マスキングテープにダイオードの向きを揃えて並べます。
 - パッドを温めはんだを溶かし予備はんだします
@@ -223,6 +231,10 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 ## 3.4. キーソケットの取り付け
 
 こて先 C 型、はんだ（φ0.8mm）で作業を進めます。
+
+![キーソケット](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket.jpg)
+
+![キーソケットの向き](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket-diode.jpg)
 
 - 取り付け方法はチップ抵抗、チップコンデンサ、ダイオードの取り付け方と同様です。
 - 予備ハンダを行って作業を進めてください。
@@ -238,6 +250,8 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 ## 3.6. タクトスイッチ(リセットスイッチ)の取り付け
 
 こて先 C 型、はんだ（φ0.8mm）で作業を進めます。
+
+![スイッチ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Switch.jpg)
 
 - 取り付けは基板のおもて面からスイッチ部品を穴に差し込みます。
 - マスキングテープなどで固定して裏返しにします。
@@ -255,8 +269,23 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 
 はんだ付けするのはコンスルーと Pro Micro だけです。
 
+![コンスルーの向きを確認１](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Conthrough-1.jpg)
+
+![コンスルーの向きを確認２](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Conthrough-2.jpg)
+
+![コンスルーを同一方向で基板にさす](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Conthrough-3.jpg)
+
+![コンスルーを正しく基板にさしたところ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/Conthrough-4.jpg)
+
 - コンスルーの向きを確認し基板のおもて面からコンスルーを穴に挿す（２本ともさす）
 - その上のピンに Pro Micro を裏返しにして取り付けます。（USB コネクタのある方が下に向きます）
+
+![基板の切り欠きのある部分を見たところ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/pro-micro-1.jpg)
+
+![USB-Cの端子を下にしてコンスルーにさしたところ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/pro-micro-2.jpg)
+
+![Pro-Microを横から見たところ](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/pro-micro-3.jpg)
+
 - Pro Micro とコンスルーをはんだで取り付けます。
 - ピン数が多いのでコンスルーと Pro Micro が浮かないように四隅を取り付けてください。（対角線上のピンから順番に取り付ける）
 - 残りのピンをはんだ付けしていきます。
@@ -267,7 +296,9 @@ Pro Micro が故障した場合にも取り替えが可能になりますので�
 
 ## 3.8. ロータリーエンコーダの取り付け
 
-基板のおもて面から部品を３つ取り付けていきます。
+![エンコーダー](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/encoder.jpg)
+
+基板のおもて面(マイコン実装部分に rev 番号が書かれている方がおもて面です)から部品を３つ取り付けていきます。
 ３つともそれぞれの穴にピンが折れないようにさしてください。
 一応、マスキングテープで抜けないようにとめておきましょう。
 
@@ -334,6 +365,10 @@ LED 無しでもキーボードは使用できますし、すべての LED を�
 YS-SK6812MINI-E or SK6812MINI-E の４ピンのうち切り欠きがある足と、マーキングされているパッドを合わせて LED を載せて半田付けします。
 
 LED には全ておもて面向きに光が点灯するようにつけます。下写真のようにピンの切り欠きとマーキングを合わせてさえいれば間違いはないと思います。
+
+![LED](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/LED_chip.jpg)
+
+![](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket_diode_LED.jpg)
 
 また、取り付けは一度に４ピンすべてのはんだ付けをするのではなく、１ピンもしくは２ピンづつくらいで時間をあけてはんだ付けしてください。
 やり方としては１０個ほどの LED を一度に載せ一度はんだを当てたら次の LED の半田付けに移るようにします。こうすると１つの LED に熱を加え続けることを防げます。
