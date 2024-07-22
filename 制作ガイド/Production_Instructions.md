@@ -129,7 +129,7 @@ FreeAdrs32_knob
 - ワッシャーは無くても大丈夫ですが製造誤差によりネジを閉めたときに緩むかもしれません。そんな時にご利用ください。部品調達一覧表に品番を記載してあります。
 - OLED カバー購入先の QR コードは下記に。
 
-![OLED_QR_CODE](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/oled-qr-code.png)
+![OLED_QR_CODE](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/oled-qr-code.jpg)
 
 # 2. 準備
 
