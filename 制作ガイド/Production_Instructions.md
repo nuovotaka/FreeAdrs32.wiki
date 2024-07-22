@@ -224,7 +224,7 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 
 ![ダイオードの線](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/diode.jpg)
 
-![ソケットとダイオード](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket-diode.jpg)
+![ソケットとダイオード](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket_diode.jpg)
 
 - はんだ（φ0.8mm）を準備し作業を行います。
 - マスキングテープにダイオードの向きを揃えて並べます。
@@ -239,9 +239,9 @@ FreeAdrs32_knob を動作させるには、ご準備いただいた ProMicro へ
 
 こて先 C 型、はんだ（φ0.8mm）で作業を進めます。
 
-![キーソケット](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket.jpg)
+![キーソケット](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB_socket.jpg)
 
-![キーソケットの向き](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket-diode.jpg)
+![キーソケットの向き](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/PCB-socket_diode.jpg)
 
 - 取り付け方法はチップ抵抗、チップコンデンサ、ダイオードの取り付け方と同様です。
 - 予備ハンダを行って作業を進めてください。
