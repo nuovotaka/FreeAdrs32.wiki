@@ -447,6 +447,13 @@ USB ケーブルを接続しているのにキーボードが認識されない�
 
 ※ REMAP の使用方法については[自キ温泉ガイドのサリチル酸](https://salicylic-acid3.hatenablog.com/entry/remap-manual)の記事に詳しく掲載されています。
 
+- FreeAdrs32_knob は [Vial](https://get.vial.today/) にも対応しています。
+  こちらはマイコンを「SparkFun Pro Micro RP2040 DEV-18288」に変更しファームウェアの書き込みが必要です。
+  ファームウェア`*.U2F`形式のファイルは[こちら](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/vial-qmk/.build/nuovotaka_freeadrs32_knob_rev1_2_vial.uf2)に用意してあります。ファイルをダウンロードしご活用ください。
+
+- ファイルの書き込みはリセットボタンを素早く２回クリックし、「RPI-RP2」のフォルダが現れますのでそこのフォルダ内に`U2F形式`のファイルをドラッグ＆ペーストしてください。書き込みはこれで終了です。
+- [Vial](https://get.vial.today/)のページを開き、[START VIAL WEB](https://vial.rocks/)をクリックしキーボードが表示されたらお好みのキー配列に変更しましょう。
+
 # 9. FreeAdrs32_knob の使い方
 
 - ロータリーエンコーダの上段は、Page UP,Down
