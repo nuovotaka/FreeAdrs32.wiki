@@ -105,7 +105,7 @@ FreeAdrs32_knob
 
 - ご注意
   Pro Micro を選択の場合は、ファームウェアは[REMAP](https://remap-keys.app/configure)の対応となります。
-  SparkFun Pro Micro DEV-18288 を選択の場合は、ファームウェアが[Vial](https://get.vial.today/)の対応のなります。
+  SparkFun Pro Micro DEV-18288 を選択の場合は、ファームウェアが[Vial](https://get.vial.today/)の対応となります。
 
 ## 1.3. 組み立て後でも取り付けられる部品
 
@@ -412,6 +412,8 @@ LED の点灯試験で故障しているなと思った時は、はんだゴテ�
 ### 6.3.1. Pro Micro
 
 [REMAP](https://remap-keys.app/configure)にアクセスしテスト用のファームウェアを書き込みしてください。
+
+※ REMAP の使用方法については[自キ温泉ガイドのサリチル酸](https://salicylic-acid3.hatenablog.com/entry/remap-manual)の記事に詳しく掲載されています。
 
 ### 6.3.2. SparkFun Pro Micro
 
