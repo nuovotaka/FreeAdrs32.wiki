@@ -481,7 +481,7 @@ USB ケーブルを接続しているのにキーボードが認識されない�
 FreeAdrs32_knob は [Vial](https://get.vial.today/) にも対応しています。
 
 こちらはマイコンを「SparkFun Pro Micro RP2040 DEV-18288」に変更しファームウェアの書き込みが必要です。
-ファームウェア`*.U2F`形式のファイルは[こちら](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/vial-qmk/.build/nuovotaka_freeadrs32_knob_rev1_2_vial.uf2)に用意してあります。ファイルをダウンロードしご活用ください。
+ファームウェア`*.UF2`形式のファイルは[こちら](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/vial-qmk/.build/nuovotaka_freeadrs32_knob_rev1_2_vial.uf2)に用意してあります。ファイルをダウンロードしご活用ください。
 
 ## 8.2.2. フラッシュ方法
 
