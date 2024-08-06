@@ -466,7 +466,7 @@ OLED モジュールがなければ別になくても問題ありません。
 
 ## 8.1. REMAP
 
-FreeAdrs32_knob は [REMAP](https://remap-keys.app/configure) に対応していますので特別なソフトをインストールしなくてもファームウェアの書き込みとキーマップの変更が可能です。
+FreeAdrs32_knob は [REMAP](https://remap-keys.app/catalog/ka9KSTtAjobKhGdm4Gkm) に対応していますので特別なソフトをインストールしなくてもファームウェアの書き込みとキーマップの変更が可能です。
 
 REMAP を使用するために下記の VIA 対応ファームウェアを書き込んでください
 
