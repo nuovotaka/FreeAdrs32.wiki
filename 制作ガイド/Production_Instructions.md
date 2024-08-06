@@ -475,6 +475,7 @@ FreeAdrs32_knob VIA 対応版ファームウェア REMAP カタログの FreeADr
 USB ケーブルを接続しているのにキーボードが認識されない場合は、半田付けした RESET スイッチを素早く 2 回押すと認識されると思います。
 
 ※ REMAP の使用方法については[自キ温泉ガイドのサリチル酸](https://salicylic-acid3.hatenablog.com/entry/remap-manual)の記事に詳しく掲載されています。
+※ REMAP 利用には Google Chrome をご利用ください。
 
 ## 8.2.1 Vial
 
