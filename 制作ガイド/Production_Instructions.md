@@ -140,9 +140,9 @@ FreeAdrs32_knob
 
 - LED で SK6812MINI がありますが、こちらは本製品では使用できませんので LED をご購入の際はお気をつけください。
 - ワッシャーは無くても大丈夫ですが製造誤差によりネジを閉めたときに緩むかもしれません。そんな時にご利用ください。部品調達一覧表に品番を記載してあります。
-- OLED カバー購入先の QR コードは下記に。
+- OLED カバー設計図は下記のPDFをご覧ください。
 
-![OLED_QR_CODE](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/images/oled-qr-code.jpg)
+[Clear Plate PDFファイル](https://github.com/nuovotaka/FreeAdrs32/blob/main/FreeAdrs32_knob/Doc/2025-2-4_clear-plate.pdf)
 
 # 2. 準備
 
